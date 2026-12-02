@@ -153,6 +153,15 @@ select,.btn{font:inherit;font-size:13.5px;color:inherit;background:var(--bg);
 [id="summary"],[id="practice"],[id="sources"],[id="results"]{scroll-margin-top:6rem}
 .section-nav{display:flex;flex-wrap:wrap;gap:16px;margin:18px 0;font-size:14px}
 .scope-note{border-left:3px solid var(--key);padding:8px 14px;max-width:85ch;font-size:14px;line-height:1.8;background:var(--soft)}
+.review-map{margin:0}.review-map .map-toolbar{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+#workflow{scroll-margin-top:7rem}
+.review-map .map-toolbar h2{margin:0}.map-toolbar a{text-decoration:none}
+.review-map .map-help{margin:8px 0 14px;color:var(--muted);font-size:14px}
+.map-viewport{max-width:100%;width:fit-content;overflow-x:auto;border:1px solid var(--line);border-radius:12px}
+.map-viewport>svg{display:block;max-width:100%;height:auto}.map-viewport.has-flow>svg{min-width:550px}
+.map-evidence{margin:12px 0 0;max-width:82ch}.map-evidence summary{cursor:pointer;font-weight:650}
+.map-evidence li{margin-block:14px}.map-evidence h3,.map-evidence p{margin:4px 0}
+li[data-reviewed-step]{scroll-margin-top:6rem}
 .edition-pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,265px),1fr));gap:1.2rem}.edition-pair>div{padding:12px;background:var(--soft);border-radius:8px}[id^="edition-"]{scroll-margin-top:6rem}
 .source-fold{border-bottom:1px solid var(--line);padding:12px 0}.source-fold>summary{font-weight:700;cursor:pointer;padding:6px 0}
 .source-fold[open]>summary{margin-bottom:12px}
@@ -484,7 +493,7 @@ footer.site a{color:var(--muted)}
   };
 })();
 </script>
-</head><body><div class="pages-pr-preview" role="status">미리보기 · PR #37 · 운영 사이트 아님 · b85452ce48a4 · <a href="https://github.com/amnotyoung/overseas-procurement-100/pull/37">PR에서 검토하기</a></div>
+</head><body><div class="pages-pr-preview" role="status">미리보기 · PR #37 · 운영 사이트 아님 · 74d23b6d250f · <a href="https://github.com/amnotyoung/overseas-procurement-100/pull/37">PR에서 검토하기</a></div>
 <header class="site"><div class="wrap">
   <a class="brand" href="../../index.html">그 나라, 조달하고 건축하려면?</a>
   <span class="brand-sub">협력국 조달·건축 법·제도 안내</span>
@@ -500,12 +509,35 @@ footer.site a{color:var(--muted)}
   <label for="sel">제도 선택</label><select id="sel"><option value="rwanda-bidding-system" selected>르완다 전자조달 공급자 등록</option><option value="rwanda-oda-project-pipeline">르완다 KOICA 사업형성</option></select></div></div><main class="wrap">
 <section class="hero"><h1>르완다 전자조달 공급자 등록</h1><p class="lede">르완다 공공조달청이 안내하는 Umucyo 공급자 등록에 한정한다.</p>
 <p class="meta">기관 운영안내 대조 · 대조일 <time>2026-12-02</time></p></section>
+<section class="blk" id="workflow"><figure class="review-map"><div class="map-toolbar">
+<h2>업무구조도</h2><a class="btn" href="../../boards/rwanda-bidding-system.svg" download="rwanda-bidding-system.svg">SVG 저장</a></div>
+<figcaption class="map-help">선은 주체가 맡은 일을 표시합니다. 카드를 선택하면 해당 항목과 원문 근거가 열립니다.</figcaption>
+<div class="map-viewport" tabindex="0" role="region" aria-label="업무구조도"><svg xmlns="http://www.w3.org/2000/svg" width="472" height="206" viewBox="0 0 472 206" data-reviewed-diagram="rwanda-bidding-system" class="reviewed-svg" role="group" aria-labelledby="map-title-rwanda-bidding-system map-desc-rwanda-bidding-system" font-family="-apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif"><title id="map-title-rwanda-bidding-system">르완다 전자조달 공급자 등록 업무구조도</title><desc id="map-desc-rwanda-bidding-system">르완다 공공조달청이 안내하는 Umucyo 공급자 등록에 한정한다.</desc><style>.rb-bg{fill:var(--bg,#fff)}.rb-rule{stroke:var(--line,#dce4df)}
+.rb-head,.rb-id,.rb-cite,.rb-foot{fill:var(--muted,#53665a)}
+.rb-head{font-size:12px;font-weight:700}.rb-id{font-size:11px;font-weight:700;letter-spacing:.06em}
+.rb-actor{fill:var(--key-bg,#eaf5ee);stroke:var(--key,#20834a);stroke-opacity:.4}
+.rb-actor-name{fill:var(--fg,#18271d);font-size:15px;font-weight:600}
+.rb-card{fill:var(--bg,#fff);stroke:var(--muted,#738579);stroke-width:1.2}
+.rb-step-name{font-size:18px;font-weight:700;fill:var(--fg,#18271d)}.rb-cite,.rb-foot{font-size:12px}
+.rb-owner{fill:none;stroke:var(--muted,#78887e);stroke-width:1.5}
+.rb-flow{fill:none;stroke:var(--key,#157f3d);stroke-width:2.3;stroke-linejoin:round}
+.rb-flow-hit{fill:none;stroke:transparent;stroke-width:14;pointer-events:stroke}
+.rb-label-hit{fill:transparent;pointer-events:all}
+.rb-leader{stroke:var(--key,#157f3d);stroke-opacity:.45;stroke-dasharray:2 3}
+.rb-label{fill:var(--key,#116b35);font-size:13px;font-weight:650}.rb-tip{fill:var(--key,#157f3d)}
+.rb-link{cursor:pointer;text-decoration:none}
+.rb-link:hover .rb-card,.rb-link:focus .rb-card{fill:var(--key-bg,#eaf5ee);stroke:var(--key,#157f3d);stroke-width:2.5}
+.rb-connection:hover .rb-flow,.rb-connection:focus-within .rb-flow{stroke-width:4}
+.rb-link:hover .rb-label,.rb-link:focus .rb-label{text-decoration:underline}</style><rect width="472" height="206" class="rb-bg" /><text x="18" y="25" class="rb-head"><tspan x="18" dy="0">담당 주체</tspan></text><text x="206" y="25" class="rb-head"><tspan x="206" dy="0">확인된 단계</tspan></text><line x1="12" y1="35" x2="460" y2="35" class="rb-rule" /><g data-diagram-actor="공급자"><rect x="18" y="82" width="152" height="38" rx="8" class="rb-actor" /><text x="28" y="107" class="rb-actor-name"><tspan x="28" dy="0">공급자</tspan></text><path d="M170 101 H187 V101" class="rb-owner" /></g><line x1="187" x2="206" y1="101" y2="101" data-actor-step="P02" data-actor="공급자" class="rb-owner" /><a href="https://www.rppa.gov.rw/faqs" target="_blank" rel="noopener" tabindex="0" data-diagram-node="P02" aria-label="공급자 계정과 인증서 등록 근거 보기" class="rb-link"><title>공급자 · Umucyo에서 공급자 등록 양식을 제출하고 디지털 인증서를 연결한다. 등록관리자의 승인을 거친 인증서로 로그인할 수 있다. · Umucyo 공급자 등록 안내 Supplier registration and digital certificate, FAQ</title><rect x="206" y="44" width="248" height="114" rx="9" class="rb-card" /><text x="219" y="61" class="rb-id"><tspan x="219" dy="0">P02</tspan></text><text x="219" y="84" class="rb-step-name"><tspan x="219" dy="0">공급자 계정과 인증서</tspan><tspan x="219" dy="22">등록</tspan></text><text x="219" y="127" class="rb-cite"><tspan x="219" dy="0">Supplier registration and digital</tspan><tspan x="219" dy="15">certificate, FAQ</tspan></text></a><line x1="12" y1="175" x2="460" y2="175" class="rb-rule" /><text x="18" y="195" class="rb-foot"><tspan x="18" dy="0">르완다 전자조달 공급자 등록 · 항목 대조 2026-12-02</tspan></text></svg></div>
+</figure></section>
 <section class="blk"><h2>원문을 확인한 항목</h2>
 <p class="desc">각 항목에 적용 주체와 근거 위치를 표시합니다. 항목의 배열은 법정 선후관계를 뜻하지 않습니다.</p>
 <button id="copy-steps" class="btn" type="button">항목과 출처 복사</button> <small id="copy-status" role="status"></small>
 <ul class="plain" id="readable-steps"><li id="step-P02" data-reviewed-step="P02">
   <h3>공급자 계정과 인증서 등록</h3><p><b>공급자</b> · Umucyo에서 공급자 등록 양식을 제출하고 디지털 인증서를 연결한다. 등록관리자의 승인을 거친 인증서로 로그인할 수 있다.</p>
   <p class="cite">근거 원문 · <a class="ref" href="https://www.rppa.gov.rw/faqs" target="_blank" rel="noopener">르완다 공공조달청(RPPA) · Umucyo 공급자 등록 안내 · RPPA 자주 묻는 질문 · Supplier registration and digital certificate, FAQ</a></p></li></ul></section></main>
+<dialog class="drawer" id="map-dialog" aria-labelledby="map-dialog-title"><div class="pane">
+<button class="close" type="button" aria-label="상세 닫기">×</button><div class="map-dialog-body"></div></div></dialog>
 <footer class="site"><div class="wrap">
   국가별 조달·ODA 건축 법제의 기준일 현재 참고자료입니다. 법률 자문이나 해당국 정부·KOICA의 공식 해석이 아닙니다.<br>
   자료별 현행·운영 상태는 표시된 확인일과 판단근거로 사이트가 관리합니다. 실제 사업에서는 기준일 이후 변경사항과 해당 공고·대상지에 대한 관할기관의 최종 적용판정을 확인해야 합니다.<br>
@@ -574,5 +606,28 @@ document.querySelector('#dbody')?.addEventListener('click', async event => {
     status.textContent = '선택된 문장과 출처를 복사하세요.';
   }
 });
+
+const map = document.querySelector('svg[data-reviewed-diagram]');
+const mapDialog = document.querySelector('#map-dialog');
+if (map && mapDialog && typeof mapDialog.showModal === 'function') {
+  let opener;
+  map.addEventListener('click', event => {
+    const card = event.target.closest('a[data-diagram-node], a[data-diagram-edge], a[data-diagram-route]');
+    if (!card || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    const edgeId = card.dataset.diagramEdge || card.dataset.diagramRoute;
+    const target = edgeId ? 'relation-' + edgeId : 'step-' + card.dataset.diagramNode;
+    const original = document.getElementById(target);
+    if (!original) return;
+    event.preventDefault();
+    opener = card.dataset.diagramRoute ? map.querySelector('[data-diagram-edge="' + edgeId + '"]') : card;
+    const body = mapDialog.querySelector('.map-dialog-body');
+    body.replaceChildren(...Array.from(original.children, child => child.cloneNode(true)));
+    body.querySelector('h3').id = 'map-dialog-title';
+    mapDialog.showModal();
+  });
+  mapDialog.querySelector('.close').addEventListener('click', () => mapDialog.close());
+  mapDialog.addEventListener('click', event => { if (event.target === mapDialog) mapDialog.close(); });
+  mapDialog.addEventListener('close', () => opener?.focus({preventScroll: true}));
+}
 </script>
 </body></html>
