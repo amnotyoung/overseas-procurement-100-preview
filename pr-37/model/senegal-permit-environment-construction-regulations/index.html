@@ -156,9 +156,12 @@ select,.btn{font:inherit;font-size:13.5px;color:inherit;background:var(--bg);
 .review-map{margin:0}.review-map .map-toolbar{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
 #workflow{scroll-margin-top:7rem}
 .review-map .map-toolbar h2{margin:0}.map-toolbar a{text-decoration:none}
+.map-picker{display:flex;align-items:center;gap:6px;max-width:100%;font-size:14px}.map-picker select{min-width:0;max-width:72vw;font:inherit;color:var(--fg);background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:6px}
 .review-map .map-help{margin:8px 0 14px;color:var(--muted);font-size:14px}
-.map-viewport{max-width:100%;width:fit-content;overflow-x:auto;border:1px solid var(--line);border-radius:12px}
-.map-viewport>svg{display:block;max-width:100%;height:auto}.map-viewport.has-flow>svg{min-width:550px}
+.map-viewport{width:100%;max-width:760px}
+.map-viewport>svg{display:block;width:100%;height:auto}
+.map-viewport>svg[data-layout="narrow"]{display:none}
+@media(max-width:640px){.map-viewport>svg[data-layout="wide"]{display:none}.map-viewport>svg[data-layout="narrow"]{display:block;width:100%;max-width:460px}}
 .map-evidence{margin:12px 0 0;max-width:82ch}.map-evidence summary{cursor:pointer;font-weight:650}
 .map-evidence li{margin-block:14px}.map-evidence h3,.map-evidence p{margin:4px 0}
 li[data-reviewed-step]{scroll-margin-top:6rem}
@@ -493,7 +496,7 @@ footer.site a{color:var(--muted)}
   };
 })();
 </script>
-</head><body><div class="pages-pr-preview" role="status">미리보기 · PR #37 · 운영 사이트 아님 · 74d23b6d250f · <a href="https://github.com/amnotyoung/overseas-procurement-100/pull/37">PR에서 검토하기</a></div>
+</head><body><div class="pages-pr-preview" role="status">미리보기 · PR #37 · 운영 사이트 아님 · c04f90b83215 · <a href="https://github.com/amnotyoung/overseas-procurement-100/pull/37">PR에서 검토하기</a></div>
 <header class="site"><div class="wrap">
   <a class="brand" href="../../index.html">그 나라, 조달하고 건축하려면?</a>
   <span class="brand-sub">협력국 조달·건축 법·제도 안내</span>
@@ -508,27 +511,35 @@ footer.site a{color:var(--muted)}
   <a id="catalog-return" href="../../index.html?country=senegal#results">국가 목록으로 돌아가기</a>
   <label for="sel">제도 선택</label><select id="sel"><option value="senegal-oda-project-pipeline">세네갈 KOICA 사업형성</option><option value="senegal-site-urban-construction-regulations">세네갈 도시계획확인서</option><option value="senegal-permit-environment-construction-regulations" selected>세네갈 건축허가 관할</option><option value="senegal-control-completion-construction-regulations">세네갈 택지분할 조성공사 완료 확인</option></select></div></div><main class="wrap">
 <section class="hero"><h1>세네갈 건축허가 관할</h1><p class="lede">도시계획법 L.281조에 정한 특정 유형 사업의 건축허가권자에 한정한다.</p>
-<p class="meta">법령·규정 조문 대조 · 대조일 <time>2026-12-02</time></p></section>
+<p class="meta">법령·규정 조문 대조 · 대조일 <time>2026-12-03</time></p></section>
 <section class="blk" id="workflow"><figure class="review-map"><div class="map-toolbar">
 <h2>업무구조도</h2><a class="btn" href="../../boards/senegal-permit-environment-construction-regulations.svg" download="senegal-permit-environment-construction-regulations.svg">SVG 저장</a></div>
-<figcaption class="map-help">선은 주체가 맡은 일을 표시합니다. 카드를 선택하면 해당 항목과 원문 근거가 열립니다.</figcaption>
-<div class="map-viewport" tabindex="0" role="region" aria-label="업무구조도"><svg xmlns="http://www.w3.org/2000/svg" width="472" height="169" viewBox="0 0 472 169" data-reviewed-diagram="senegal-permit-environment-construction-regulations" class="reviewed-svg" role="group" aria-labelledby="map-title-senegal-permit-environment-construction-regulations map-desc-senegal-permit-environment-construction-regulations" font-family="-apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif"><title id="map-title-senegal-permit-environment-construction-regulations">세네갈 건축허가 관할 업무구조도</title><desc id="map-desc-senegal-permit-environment-construction-regulations">도시계획법 L.281조에 정한 특정 유형 사업의 건축허가권자에 한정한다.</desc><style>.rb-bg{fill:var(--bg,#fff)}.rb-rule{stroke:var(--line,#dce4df)}
-.rb-head,.rb-id,.rb-cite,.rb-foot{fill:var(--muted,#53665a)}
-.rb-head{font-size:12px;font-weight:700}.rb-id{font-size:11px;font-weight:700;letter-spacing:.06em}
-.rb-actor{fill:var(--key-bg,#eaf5ee);stroke:var(--key,#20834a);stroke-opacity:.4}
-.rb-actor-name{fill:var(--fg,#18271d);font-size:15px;font-weight:600}
-.rb-card{fill:var(--bg,#fff);stroke:var(--muted,#738579);stroke-width:1.2}
-.rb-step-name{font-size:18px;font-weight:700;fill:var(--fg,#18271d)}.rb-cite,.rb-foot{font-size:12px}
-.rb-owner{fill:none;stroke:var(--muted,#78887e);stroke-width:1.5}
-.rb-flow{fill:none;stroke:var(--key,#157f3d);stroke-width:2.3;stroke-linejoin:round}
-.rb-flow-hit{fill:none;stroke:transparent;stroke-width:14;pointer-events:stroke}
-.rb-label-hit{fill:transparent;pointer-events:all}
-.rb-leader{stroke:var(--key,#157f3d);stroke-opacity:.45;stroke-dasharray:2 3}
-.rb-label{fill:var(--key,#116b35);font-size:13px;font-weight:650}.rb-tip{fill:var(--key,#157f3d)}
-.rb-link{cursor:pointer;text-decoration:none}
-.rb-link:hover .rb-card,.rb-link:focus .rb-card{fill:var(--key-bg,#eaf5ee);stroke:var(--key,#157f3d);stroke-width:2.5}
-.rb-connection:hover .rb-flow,.rb-connection:focus-within .rb-flow{stroke-width:4}
-.rb-link:hover .rb-label,.rb-link:focus .rb-label{text-decoration:underline}</style><rect width="472" height="169" class="rb-bg" /><text x="18" y="25" class="rb-head"><tspan x="18" dy="0">담당 주체</tspan></text><text x="206" y="25" class="rb-head"><tspan x="206" dy="0">확인된 단계</tspan></text><line x1="12" y1="35" x2="460" y2="35" class="rb-rule" /><g data-diagram-actor="도시계획 담당 장관"><rect x="18" y="54" width="152" height="56" rx="8" class="rb-actor" /><text x="28" y="79" class="rb-actor-name"><tspan x="28" dy="0">도시계획 담당</tspan><tspan x="28" dy="18">장관</tspan></text><path d="M170 82 H187 V82" class="rb-owner" /></g><line x1="187" x2="206" y1="82" y2="82" data-actor-step="B10" data-actor="도시계획 담당 장관" class="rb-owner" /><a href="https://faolex.fao.org/docs/pdf/Sen223968.pdf" target="_blank" rel="noopener" tabindex="0" data-diagram-node="B10" aria-label="특정 사업의 장관 허가 근거 보기" class="rb-link"><title>도시계획 담당 장관 · 국가·공공서비스, 공익사업, 외교·영사 사절단 등 L.281조가 열거한 사업에서는 도시계획 담당 장관이 건축허가를 발급하고 해당 지방자치단체 시장에게 알린다. · 도시계획법 2023-20 도시계획법 L.281조</title><rect x="206" y="44" width="248" height="77" rx="9" class="rb-card" /><text x="219" y="61" class="rb-id"><tspan x="219" dy="0">B10</tspan></text><text x="219" y="84" class="rb-step-name"><tspan x="219" dy="0">특정 사업의 장관 허가</tspan></text><text x="219" y="105" class="rb-cite"><tspan x="219" dy="0">도시계획법 L.281조</tspan></text></a><line x1="12" y1="138" x2="460" y2="138" class="rb-rule" /><text x="18" y="158" class="rb-foot"><tspan x="18" dy="0">세네갈 건축허가 관할 · 항목 대조 2026-12-02</tspan></text></svg></div>
+<figcaption class="map-help">항목을 선택하면 전체 설명과 원문 근거가 열립니다.</figcaption>
+<div class="map-viewport" role="region" aria-label="업무구조도"><svg xmlns="http://www.w3.org/2000/svg" width="760" data-reviewed-diagram="senegal-permit-environment-construction-regulations" data-layout="wide" class="reviewed-svg" role="group" aria-labelledby="map-title-senegal-permit-environment-construction-regulations-wide map-desc-senegal-permit-environment-construction-regulations-wide" font-family="-apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" height="380" viewBox="0 0 760 380"><title id="map-title-senegal-permit-environment-construction-regulations-wide">세네갈 건축허가 관할 업무구조도</title><desc id="map-desc-senegal-permit-environment-construction-regulations-wide">도시계획법 L.281조에 정한 특정 유형 사업의 건축허가권자에 한정한다.</desc><style>.rb-bg,.rb-card{fill:var(--bg,#fff)}.rb-card{stroke:var(--line,#c8d7d0);stroke-width:1.2}
+.rb-rule{stroke:var(--line,#d5dfd9)}
+.rb-title,.rb-name,.rb-value{fill:var(--fg,#172b23)}.rb-title,.rb-name{font-weight:750}
+.rb-value{font-weight:500}.rb-value[data-number]{fill:var(--key,#186541);font-weight:750}
+.rb-actor,.rb-condition,.rb-destination{fill:var(--key,#186541);font-weight:650}
+.rb-overview-card{fill:var(--key-bg,#e7f2ec);stroke:var(--key,#186541);stroke-opacity:.28}
+.rb-link:hover .rb-overview-card,.rb-link:focus .rb-overview-card{stroke-opacity:1;stroke-width:2}
+.rb-label,.rb-cite,.rb-foot{fill:var(--muted,#4a6155)}.rb-label{font-weight:650}
+.rb-link{cursor:pointer;text-decoration:none}.rb-link:focus .rb-card,.rb-link:hover .rb-card{stroke:var(--key,#186541);stroke-width:2.5}
+.rb-link:focus .rb-condition,.rb-link:hover .rb-condition,.rb-link:focus .rb-destination,.rb-link:hover .rb-destination{text-decoration:underline}
+.rb-flow{fill:none;stroke:var(--key,#21704e);stroke-width:2;stroke-linejoin:round}.rb-tip{fill:var(--key,#21704e)}
+.rb-flow-hit{fill:none;stroke:transparent;stroke-width:14;pointer-events:stroke}.rb-hit{fill:transparent;pointer-events:all}
+.rb-result{fill:var(--key-bg,#e7f2ec)}</style><rect width="100%" height="100%" class="rb-bg" /><text x="19" y="29" font-size="23" class="rb-title"><tspan x="19" dy="0">세네갈 건축허가 관할</tspan></text><text x="19" y="56" font-size="15" class="rb-foot"><tspan x="19" dy="0">도시계획법 L.281조에 정한 특정 유형 사업의 건축허가권자에 한정한다.</tspan></text><a href="https://faolex.fao.org/docs/pdf/Sen223968.pdf" aria-label="도시계획 담당 장관 · 특정 사업의 장관 허가 · 적용 사업 국가·공공서비스, 공익사업, 외교·영사 사절단 등 L.281조가 열거한 사업 / 허가권자 도시계획 담당 장관 / 허가 후 통지 해당 지방자치단체 시장에게 알린다 · 근거 보기" tabindex="0" data-diagram-node="B10" id="senegal-permit-environment-construction-regulations-wide-B10" class="rb-link" target="_blank" rel="noopener"><rect x="14" y="76" width="732" rx="9" class="rb-card" height="240" /><text x="34" y="109" font-size="23" class="rb-name"><tspan x="34" dy="0">특정 사업의 장관 허가</tspan></text><g data-actor-step="B10" data-diagram-actor="도시계획 담당 장관"><text x="34" y="133" font-size="15" class="rb-actor"><tspan x="34" dy="0">도시계획 담당 장관</tspan></text></g><g data-diagram-fact="B10"><line x1="34" x2="726" y1="147" y2="147" class="rb-rule" /><text x="34" y="170" font-size="15" class="rb-label"><tspan x="34" dy="0">적용 사업</tspan></text><text x="210" y="172" font-size="18" class="rb-value"><tspan x="210" dy="0">국가·공공서비스, 공익사업, 외교·영사 사절단 등</tspan><tspan x="210" dy="24">L.281조가 열거한 사업</tspan></text></g><g data-diagram-fact="B10"><line x1="34" x2="726" y1="209" y2="209" class="rb-rule" /><text x="34" y="232" font-size="15" class="rb-label"><tspan x="34" dy="0">허가권자</tspan></text><text x="210" y="234" font-size="18" class="rb-value"><tspan x="210" dy="0">도시계획 담당 장관</tspan></text></g><g data-diagram-fact="B10"><line x1="34" x2="726" y1="247" y2="247" class="rb-rule" /><text x="34" y="270" font-size="15" class="rb-label"><tspan x="34" dy="0">허가 후 통지</tspan></text><text x="210" y="272" font-size="18" class="rb-value"><tspan x="210" dy="0">해당 지방자치단체 시장에게 알린다</tspan></text></g><text x="34" y="304" font-size="15" class="rb-cite"><tspan x="34" dy="0">도시계획법 L.281조</tspan></text></a><a href="https://faolex.fao.org/docs/pdf/Sen223968.pdf" aria-label="도시계획법 2023-20 원문" class="rb-link" target="_blank" rel="noopener"><text x="19" y="351" font-size="15" class="rb-cite"><tspan x="19" dy="0">도시계획법 2023-20 · 2023-12-29 제정, 2024-01-17 관보</tspan></text></a><text x="19" y="370" font-size="12" class="rb-foot"><tspan x="19" dy="0">원문 대조 2026-12-03</tspan></text></svg><svg xmlns="http://www.w3.org/2000/svg" width="345" data-reviewed-diagram="senegal-permit-environment-construction-regulations" data-layout="narrow" class="reviewed-svg" role="group" aria-labelledby="map-title-senegal-permit-environment-construction-regulations-narrow map-desc-senegal-permit-environment-construction-regulations-narrow" font-family="-apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" height="501" viewBox="0 0 345 501"><title id="map-title-senegal-permit-environment-construction-regulations-narrow">세네갈 건축허가 관할 업무구조도</title><desc id="map-desc-senegal-permit-environment-construction-regulations-narrow">도시계획법 L.281조에 정한 특정 유형 사업의 건축허가권자에 한정한다.</desc><style>.rb-bg,.rb-card{fill:var(--bg,#fff)}.rb-card{stroke:var(--line,#c8d7d0);stroke-width:1.2}
+.rb-rule{stroke:var(--line,#d5dfd9)}
+.rb-title,.rb-name,.rb-value{fill:var(--fg,#172b23)}.rb-title,.rb-name{font-weight:750}
+.rb-value{font-weight:500}.rb-value[data-number]{fill:var(--key,#186541);font-weight:750}
+.rb-actor,.rb-condition,.rb-destination{fill:var(--key,#186541);font-weight:650}
+.rb-overview-card{fill:var(--key-bg,#e7f2ec);stroke:var(--key,#186541);stroke-opacity:.28}
+.rb-link:hover .rb-overview-card,.rb-link:focus .rb-overview-card{stroke-opacity:1;stroke-width:2}
+.rb-label,.rb-cite,.rb-foot{fill:var(--muted,#4a6155)}.rb-label{font-weight:650}
+.rb-link{cursor:pointer;text-decoration:none}.rb-link:focus .rb-card,.rb-link:hover .rb-card{stroke:var(--key,#186541);stroke-width:2.5}
+.rb-link:focus .rb-condition,.rb-link:hover .rb-condition,.rb-link:focus .rb-destination,.rb-link:hover .rb-destination{text-decoration:underline}
+.rb-flow{fill:none;stroke:var(--key,#21704e);stroke-width:2;stroke-linejoin:round}.rb-tip{fill:var(--key,#21704e)}
+.rb-flow-hit{fill:none;stroke:transparent;stroke-width:14;pointer-events:stroke}.rb-hit{fill:transparent;pointer-events:all}
+.rb-result{fill:var(--key-bg,#e7f2ec)}</style><rect width="100%" height="100%" class="rb-bg" /><text x="11" y="27" font-size="21" class="rb-title"><tspan x="11" dy="0">세네갈 건축허가 관할</tspan></text><text x="11" y="52" font-size="13" class="rb-foot"><tspan x="11" dy="0">도시계획법 L.281조에 정한 특정 유형 사업의</tspan><tspan x="11" dy="18">건축허가권자에 한정한다.</tspan></text><a href="https://faolex.fao.org/docs/pdf/Sen223968.pdf" aria-label="도시계획 담당 장관 · 특정 사업의 장관 허가 · 적용 사업 국가·공공서비스, 공익사업, 외교·영사 사절단 등 L.281조가 열거한 사업 / 허가권자 도시계획 담당 장관 / 허가 후 통지 해당 지방자치단체 시장에게 알린다 · 근거 보기" tabindex="0" data-diagram-node="B10" id="senegal-permit-environment-construction-regulations-narrow-B10" class="rb-link" target="_blank" rel="noopener"><rect x="6" y="90" width="333" rx="9" class="rb-card" height="336" /><text x="18" y="121" font-size="21" class="rb-name"><tspan x="18" dy="0">특정 사업의 장관 허가</tspan></text><g data-actor-step="B10" data-diagram-actor="도시계획 담당 장관"><text x="18" y="143" font-size="13" class="rb-actor"><tspan x="18" dy="0">도시계획 담당 장관</tspan></text></g><g data-diagram-fact="B10"><line x1="18" x2="327" y1="157" y2="157" class="rb-rule" /><text x="18" y="178" font-size="13" class="rb-label"><tspan x="18" dy="0">적용 사업</tspan></text><text x="18" y="201" font-size="17" class="rb-value"><tspan x="18" dy="0">국가·공공서비스, 공익사업,</tspan><tspan x="18" dy="23">외교·영사 사절단 등 L.281조가</tspan><tspan x="18" dy="23">열거한 사업</tspan></text></g><g data-diagram-fact="B10"><line x1="18" x2="327" y1="260" y2="260" class="rb-rule" /><text x="18" y="281" font-size="13" class="rb-label"><tspan x="18" dy="0">허가권자</tspan></text><text x="18" y="304" font-size="17" class="rb-value"><tspan x="18" dy="0">도시계획 담당 장관</tspan></text></g><g data-diagram-fact="B10"><line x1="18" x2="327" y1="317" y2="317" class="rb-rule" /><text x="18" y="338" font-size="13" class="rb-label"><tspan x="18" dy="0">허가 후 통지</tspan></text><text x="18" y="361" font-size="17" class="rb-value"><tspan x="18" dy="0">해당 지방자치단체 시장에게</tspan><tspan x="18" dy="23">알린다</tspan></text></g><text x="18" y="414" font-size="13" class="rb-cite"><tspan x="18" dy="0">도시계획법 L.281조</tspan></text></a><a href="https://faolex.fao.org/docs/pdf/Sen223968.pdf" aria-label="도시계획법 2023-20 원문" class="rb-link" target="_blank" rel="noopener"><text x="11" y="455" font-size="13" class="rb-cite"><tspan x="11" dy="0">도시계획법 2023-20 · 2023-12-29 제정,</tspan><tspan x="11" dy="17">2024-01-17 관보</tspan></text></a><text x="11" y="491" font-size="12" class="rb-foot"><tspan x="11" dy="0">원문 대조 2026-12-03</tspan></text></svg></div>
 </figure></section>
 <section class="blk"><h2>원문을 확인한 항목</h2>
 <p class="desc">각 항목에 적용 주체와 근거 위치를 표시합니다. 항목의 배열은 법정 선후관계를 뜻하지 않습니다.</p>
@@ -536,8 +547,7 @@ footer.site a{color:var(--muted)}
 <ul class="plain" id="readable-steps"><li id="step-B10" data-reviewed-step="B10">
   <h3>특정 사업의 장관 허가</h3><p><b>도시계획 담당 장관</b> · 국가·공공서비스, 공익사업, 외교·영사 사절단 등 L.281조가 열거한 사업에서는 도시계획 담당 장관이 건축허가를 발급하고 해당 지방자치단체 시장에게 알린다.</p>
   <p class="cite">근거 원문 · <a class="ref" href="https://faolex.fao.org/docs/pdf/Sen223968.pdf" target="_blank" rel="noopener">세네갈 공화국 관보 · 도시계획법 2023-20 · 2023-12-29 제정, 2024-01-17 관보 · 도시계획법 L.281조</a></p></li></ul></section></main>
-<dialog class="drawer" id="map-dialog" aria-labelledby="map-dialog-title"><div class="pane">
-<button class="close" type="button" aria-label="상세 닫기">×</button><div class="map-dialog-body"></div></div></dialog>
+<dialog class="drawer" id="map-dialog" aria-labelledby="map-dialog-title"><div class="pane"><form method="dialog"><button class="close" aria-label="상세 닫기">×</button></form><div class="map-dialog-body"></div></div></dialog>
 <footer class="site"><div class="wrap">
   국가별 조달·ODA 건축 법제의 기준일 현재 참고자료입니다. 법률 자문이나 해당국 정부·KOICA의 공식 해석이 아닙니다.<br>
   자료별 현행·운영 상태는 표시된 확인일과 판단근거로 사이트가 관리합니다. 실제 사업에서는 기준일 이후 변경사항과 해당 공고·대상지에 대한 관할기관의 최종 적용판정을 확인해야 합니다.<br>
@@ -607,27 +617,62 @@ document.querySelector('#dbody')?.addEventListener('click', async event => {
   }
 });
 
-const map = document.querySelector('svg[data-reviewed-diagram]');
-const mapDialog = document.querySelector('#map-dialog');
+const map = document.querySelector('.map-viewport');
+const hostDialog = window.frameElement?.ownerDocument.querySelector('#bundle-evidence');
+const mapDialog = hostDialog || document.querySelector('#map-dialog');
+const mapPicker = document.querySelector('#map-step');
+function goToDiagramStep(key) {
+  if (!map || !/^[BP][0-9]{2,3}$/.test(key)) return;
+  const cards = map.querySelectorAll('[data-diagram-node="' + key + '"]');
+  const card = Array.from(cards).find(item => item.getClientRects().length);
+  if (!card) return;
+  card.scrollIntoView({block: 'center'});
+  card.focus({preventScroll: true});
+  if (mapPicker) mapPicker.value = key;
+}
+function openDiagramFragment() {
+  if (location.hash.startsWith('#workflow-')) goToDiagramStep(location.hash.slice(10));
+}
+function followDiagramStep(key) {
+  goToDiagramStep(key);
+  if (location.protocol === 'http:' || location.protocol === 'https:') {
+    history.replaceState(null, '', '#workflow-' + key);
+  }
+}
+if (map) {
+  window.addEventListener('hashchange', openDiagramFragment);
+  window.addEventListener('load', openDiagramFragment);
+  mapPicker?.addEventListener('change', () => {
+    if (!mapPicker.value) return;
+    followDiagramStep(mapPicker.value);
+  });
+}
 if (map && mapDialog && typeof mapDialog.showModal === 'function') {
-  let opener;
   map.addEventListener('click', event => {
+    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    const jump = event.target.closest('a[data-diagram-jump], a[data-diagram-summary]');
+    if (jump) {
+      const key = document.getElementById(jump.getAttribute('href').slice(1))?.dataset.diagramNode;
+      if (!key) return;
+      event.preventDefault();
+      followDiagramStep(key);
+      return;
+    }
     const card = event.target.closest('a[data-diagram-node], a[data-diagram-edge], a[data-diagram-route]');
-    if (!card || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    if (!card) return;
     const edgeId = card.dataset.diagramEdge || card.dataset.diagramRoute;
     const target = edgeId ? 'relation-' + edgeId : 'step-' + card.dataset.diagramNode;
     const original = document.getElementById(target);
     if (!original) return;
     event.preventDefault();
-    opener = card.dataset.diagramRoute ? map.querySelector('[data-diagram-edge="' + edgeId + '"]') : card;
+    const opener = card.dataset.diagramRoute ? card.closest('svg').querySelector('[data-diagram-edge="' + edgeId + '"]') : card;
     const body = mapDialog.querySelector('.map-dialog-body');
     body.replaceChildren(...Array.from(original.children, child => child.cloneNode(true)));
     body.querySelector('h3').id = 'map-dialog-title';
+    mapDialog.onclick = event => { if (event.target === mapDialog) mapDialog.close(); };
+    mapDialog.addEventListener('close', () => opener?.focus({preventScroll: true}), {once: true});
     mapDialog.showModal();
   });
-  mapDialog.querySelector('.close').addEventListener('click', () => mapDialog.close());
-  mapDialog.addEventListener('click', event => { if (event.target === mapDialog) mapDialog.close(); });
-  mapDialog.addEventListener('close', () => opener?.focus({preventScroll: true}));
 }
 </script>
 </body></html>
